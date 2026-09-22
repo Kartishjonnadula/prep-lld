@@ -12,7 +12,7 @@
 
 Requirement:
 
-> **"Build a bank account system that supports deposit, withdraw, and transfer between
+   > **"Build a bank account system that supports deposit, withdraw, and transfer between
 > two accounts. Overdrafts are not allowed."**
 
 Answer in `exercises/day02_bank_account.md` or in chat:

@@ -6,19 +6,20 @@ Requirement: "Build a system to manage a coffee shop's orders."
 
 ## Q1. Candidate objects (entity + one-line responsibility)
 
-- <entity> — <responsibility>
-- <entity> — <responsibility>
+- <Orders> — <track and manage orders, contains order details, give price details>
+- <Items> — <Item name and its price no behaviour right now>
+<coffeeShop> <class which has list of items and manages do orders
 - ...
 
 ## Q2. Owner of `calculate total price of an order`
 
-- **Chosen owner:**
+- **Chosen owner:**orders
 - **Why:**
-- **Considered but rejected:** <object> — because ...
+- **Considered but rejected:** <coffeshop> —  because ... we dont need to ask every item price and sum in different class as it belongs to order
 
 ## Q3. State that must be encapsulated
 
-- **State:**
+- **State:** orders it stores its own order data , and also it stores its own price calculation and its info
 - **Invariant it protects:**
 
 ---
